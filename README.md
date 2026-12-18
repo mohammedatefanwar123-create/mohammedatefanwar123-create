@@ -54,4 +54,4 @@ I'm a student and beginner programmer building a **medium-scale AI model from sc
 ![Profile Views](https://komarev.com/ghpvc/?username=mohammedatefanwar123-create&color=blue&style=flat)
 
 *Always learning. Always building.*  
-*دائمًا بتعلم... ودائمًا ببني.*
+*.دائمًا بتعلم... ودائمًا ببني*
