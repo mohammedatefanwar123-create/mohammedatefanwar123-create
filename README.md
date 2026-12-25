@@ -41,9 +41,8 @@ I'm a student and beginner programmer building a **medium-scale AI model from sc
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohammedatefanwar123-create&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedatefanwar123-create&layout=compact&theme=tokyonight&hide_border=true)
-
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=mohammedatefanwar123-create&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=mohammedatefanwar123-create&layout=compact&theme=tokyonight&hide_border=true)
 ---
 
 ## 🔗 Connect With Me
