@@ -39,7 +39,7 @@ I'm a student and beginner programmer building a **medium-scale AI model from sc
 
 ---
 
-## 📊 GitHub Stats
+## 💀 GitHub Stats 💀
 
 ![GitHub Stats](./assets/stats/overview.svg)
 ![Top Languages](./assets/stats/languages.svg)
