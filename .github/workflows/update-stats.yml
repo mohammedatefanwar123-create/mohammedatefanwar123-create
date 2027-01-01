@@ -19,7 +19,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: bg_color=135,000000,0d0d12,2b0008&title_color=ffffff&icon_color=dc143c&text_color=c9d1d9&border_color=dc143c&hide_border=false
+          options: username=${{ github.repository_owner }}&show_icons=true&bg_color=45,050505,0a1128,2a080c&title_color=ff2a3c&icon_color=ff2a3c&text_color=e6edf3&border_color=ff2a3c&hide_border=false
           path: assets/stats/overview.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -27,7 +27,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&hide_border=true
+          options: username=${{ github.repository_owner }}&layout=compact&bg_color=45,050505,0a1128,2a080c&title_color=ff2a3c&icon_color=ff2a3c&text_color=e6edf3&border_color=ff2a3c&hide_border=false
           path: assets/stats/languages.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
