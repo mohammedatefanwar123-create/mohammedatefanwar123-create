@@ -8,16 +8,47 @@
   </defs>
 
   <rect width="500" height="265" rx="12" fill="url(#bgLang)" stroke="#7f1d1d" stroke-width="2"/>
+  
+  <g stroke="#7f1d1d" stroke-width="0.9" fill="none" opacity="0.55">
+    <!-- أعلى يسار -->
+    <line x1="0" y1="0" x2="55" y2="0"/><line x1="0" y1="0" x2="0" y2="55"/>
+    <line x1="0" y1="0" x2="42" y2="42"/><line x1="0" y1="0" x2="52" y2="18"/><line x1="0" y1="0" x2="18" y2="52"/>
+    <path d="M 14 0 A 14 14 0 0 1 0 14"/><path d="M 28 0 A 28 28 0 0 1 0 28"/><path d="M 42 0 A 42 42 0 0 1 0 42"/>
+
+    <!-- أعلى يمين -->
+    <line x1="500" y1="0" x2="445" y2="0"/><line x1="500" y1="0" x2="500" y2="55"/>
+    <line x1="500" y1="0" x2="458" y2="42"/><line x1="500" y1="0" x2="448" y2="18"/><line x1="500" y1="0" x2="482" y2="52"/>
+    <path d="M 486 0 A 14 14 0 0 0 500 14"/><path d="M 472 0 A 28 28 0 0 0 500 28"/><path d="M 458 0 A 42 42 0 0 0 500 42"/>
+
+    <!-- أسفل يسار -->
+    <line x1="0" y1="265" x2="55" y2="265"/><line x1="0" y1="265" x2="0" y2="210"/>
+    <line x1="0" y1="265" x2="42" y2="223"/><line x1="0" y1="265" x2="52" y2="247"/><line x1="0" y1="265" x2="18" y2="213"/>
+    <path d="M 14 265 A 14 14 0 0 0 0 251"/><path d="M 28 265 A 28 28 0 0 0 0 237"/><path d="M 42 265 A 42 42 0 0 0 0 223"/>
+
+    <!-- أسفل يمين -->
+    <line x1="500" y1="265" x2="445" y2="265"/><line x1="500" y1="265" x2="500" y2="210"/>
+    <line x1="500" y1="265" x2="458" y2="223"/><line x1="500" y1="265" x2="448" y2="247"/><line x1="500" y1="265" x2="482" y2="213"/>
+    <path d="M 486 265 A 14 14 0 0 1 500 251"/><path d="M 472 265 A 28 28 0 0 1 500 237"/><path d="M 458 265 A 42 42 0 0 1 500 223"/>
+  </g>
+
+  <text x="255" y="219" font-size="13" opacity="0.22" text-anchor="middle">🕷️</text>
+  <text x="158" y="227" font-size="11" opacity="0.28" text-anchor="middle">🕷️</text>
+  <text x="284" y="169" font-size="15" opacity="0.28" text-anchor="middle">💀</text>
+  <text x="161" y="114" font-size="15" opacity="0.35" text-anchor="middle">🕷️</text>
+  <text x="387" y="187" font-size="13" opacity="0.28" text-anchor="middle">💀</text>
+  <text x="301" y="86" font-size="13" opacity="0.35" text-anchor="middle">🕷️</text>
+  <text x="424" y="222" font-size="15" opacity="0.22" text-anchor="middle">💀</text>
+  <text x="188" y="168" font-size="13" opacity="0.28" text-anchor="middle">🕷️</text>
+
   <text x="24" y="34" fill="#ef4444" font-size="16" font-weight="bold" font-family="monospace">
-    💀 LANGUAGE DISTRIBUTION // DARK CORE 💀
+    🕷️ LANGUAGE DISTRIBUTION // DARK CORE 💀
   </text>
   <line x1="24" y1="45" x2="476" y2="45" stroke="#7f1d1d" stroke-width="1"/>
 
-  <!-- شريط النسب المجمّع -->
   <rect x="24" y="62" width="452" height="22" rx="4" fill="#180507" stroke="#7f1d1d" stroke-width="1"/>
   <g clip-path="inset(0px round 4px)">
     <rect x="24.0" y="62" width="452.0" height="22" fill="#dc2626"/>
   </g>
 
-  <text x="28" y="112" fill="#fca5a5" font-size="12" font-family="monospace">💀 No Data</text><rect x="215" y="102" width="140.0" height="10" rx="2" fill="#dc2626"/><text x="472" y="112" fill="#ffffff" font-size="12" text-anchor="end" font-family="monospace">100.0%</text>
+  <text x="28" y="112" fill="#fca5a5" font-size="12" font-family="monospace">🕷️ No Data</text><rect x="215" y="102" width="140.0" height="10" rx="2" fill="#dc2626"/><text x="472" y="112" fill="#ffffff" font-size="12" text-anchor="end" font-family="monospace">100.0%</text>
 </svg>
