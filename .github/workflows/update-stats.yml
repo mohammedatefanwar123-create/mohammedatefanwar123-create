@@ -19,7 +19,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=true
+          options: bg_color=135,000000,0d0d12,2b0008&title_color=ffffff&icon_color=dc143c&text_color=c9d1d9&border_color=dc143c&hide_border=false
           path: assets/stats/overview.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
