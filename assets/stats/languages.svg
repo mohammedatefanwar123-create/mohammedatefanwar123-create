@@ -13,7 +13,7 @@
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #70a5fd;
+            fill: #ff2a3c;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -38,7 +38,7 @@
       }
     }
     .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #38bdae;
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #e6edf3;
     }
     @supports(-moz-appearance: auto) {
       /* Selector detects Firefox */
@@ -47,7 +47,7 @@
     .bold { font-weight: 700 }
     .lang-name {
       font: 400 11px "Segoe UI", Ubuntu, Sans-Serif;
-      fill: #38bdae;
+      fill: #e6edf3;
     }
     .stagger {
       opacity: 0;
@@ -88,6 +88,13 @@
         
         <defs>
           
+          <linearGradient
+            id="gradient"
+            gradientTransform="rotate(45)"
+            gradientUnits="userSpaceOnUse"
+          >
+            <stop offset="0%" stop-color="#050505" />,<stop offset="50%" stop-color="#0a1128" />,<stop offset="100%" stop-color="#2a080c" />
+          </linearGradient>
           
         </defs>
         
@@ -99,10 +106,10 @@
           y="0.5"
           rx="4.5"
           height="99%"
-          stroke="#e4e2e2"
+          stroke="#ff2a3c"
           width="299"
-          fill="#1a1b27"
-          stroke-opacity="0"
+          fill="url(#gradient)"
+          stroke-opacity="1"
         />
 
         
