@@ -9,11 +9,11 @@
         aria-labelledby="descId"
       >
         <title id="titleId">𝑪𝒉𝒊𝒂𝒓𝒐𝒔𝒄𝒖𝒓𝒐&#39;s GitHub Stats, Rank: C</title>
-        <desc id="descId">Total Stars Earned: 1, Total Commits  (last year) : 19, Total PRs: 0, Total Issues: 0, Contributed to (last year): 0</desc>
+        <desc id="descId">Total Stars Earned: 1, Total Commits  (last year) : 20, Total PRs: 0, Total Issues: 0, Contributed to (last year): 0</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #ff2a3c;
+            fill: #b91c1c;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -22,7 +22,7 @@
           }
           
     .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #e6edf3;
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #fca5a5;
     }
     @supports(-moz-appearance: auto) {
       /* Selector detects Firefox */
@@ -33,7 +33,7 @@
       animation: fadeInAnimation 0.3s ease-in-out forwards;
     }
     .rank-text {
-      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #e6edf3;
+      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #fca5a5;
       animation: scaleInAnimation 0.3s ease-in-out forwards;
     }
     .rank-percentile-header {
@@ -46,18 +46,18 @@
     .not_bold { font-weight: 400 }
     .bold { font-weight: 700 }
     .icon {
-      fill: #ff2a3c;
+      fill: #991b1b;
       display: block;
     }
 
     .rank-circle-rim {
-      stroke: #ff2a3c;
+      stroke: #b91c1c;
       fill: none;
       stroke-width: 6;
       opacity: 0.2;
     }
     .rank-circle {
-      stroke: #ff2a3c;
+      stroke: #b91c1c;
       stroke-dasharray: 250;
       fill: none;
       stroke-width: 6;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 247.5352430808613;
+        stroke-dashoffset: 247.4252174515875;
       }
     }
   
@@ -107,10 +107,10 @@
           
           <linearGradient
             id="gradient"
-            gradientTransform="rotate(45)"
+            gradientTransform="rotate(90)"
             gradientUnits="userSpaceOnUse"
           >
-            <stop offset="0%" stop-color="#050505" />,<stop offset="50%" stop-color="#0a1128" />,<stop offset="100%" stop-color="#2a080c" />
+            <stop offset="0%" stop-color="#000000" />,<stop offset="50%" stop-color="#1a0000" />,<stop offset="100%" stop-color="#2e0004" />
           </linearGradient>
           
         </defs>
@@ -123,7 +123,7 @@
           y="0.5"
           rx="4.5"
           height="99%"
-          stroke="#ff2a3c"
+          stroke="#7f1d1d"
           width="466"
           fill="url(#gradient)"
           stroke-opacity="1"
@@ -191,7 +191,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >19</text>
+      >20</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
