@@ -53,46 +53,55 @@ def get_commit_count(username, repo_name):
 
 
 def spiderweb_corners(width, height):
-    # شباك عنكبوتية هندسية في الزوايا الأربع
+    # شباك عنكبوتية هندسية في الزوايا الأربع لأي كارت
     return f"""
-  <g stroke="#7f1d1d" stroke-width="0.9" fill="none" opacity="0.55">
+  <g stroke="#7f1d1d" stroke-width="0.9" fill="none" opacity="0.6">
     <!-- أعلى يسار -->
-    <line x1="0" y1="0" x2="55" y2="0"/><line x1="0" y1="0" x2="0" y2="55"/>
-    <line x1="0" y1="0" x2="42" y2="42"/><line x1="0" y1="0" x2="52" y2="18"/><line x1="0" y1="0" x2="18" y2="52"/>
+    <line x1="0" y1="0" x2="58" y2="0"/><line x1="0" y1="0" x2="0" y2="58"/>
+    <line x1="0" y1="0" x2="44" y2="44"/><line x1="0" y1="0" x2="54" y2="18"/><line x1="0" y1="0" x2="18" y2="54"/>
     <path d="M 14 0 A 14 14 0 0 1 0 14"/><path d="M 28 0 A 28 28 0 0 1 0 28"/><path d="M 42 0 A 42 42 0 0 1 0 42"/>
 
     <!-- أعلى يمين -->
-    <line x1="{width}" y1="0" x2="{width - 55}" y2="0"/><line x1="{width}" y1="0" x2="{width}" y2="55"/>
-    <line x1="{width}" y1="0" x2="{width - 42}" y2="42"/><line x1="{width}" y1="0" x2="{width - 52}" y2="18"/><line x1="{width}" y1="0" x2="{width - 18}" y2="52"/>
+    <line x1="{width}" y1="0" x2="{width - 58}" y2="0"/><line x1="{width}" y1="0" x2="{width}" y2="58"/>
+    <line x1="{width}" y1="0" x2="{width - 44}" y2="44"/><line x1="{width}" y1="0" x2="{width - 54}" y2="18"/><line x1="{width}" y1="0" x2="{width - 18}" y2="54"/>
     <path d="M {width - 14} 0 A 14 14 0 0 0 {width} 14"/><path d="M {width - 28} 0 A 28 28 0 0 0 {width} 28"/><path d="M {width - 42} 0 A 42 42 0 0 0 {width} 42"/>
 
     <!-- أسفل يسار -->
-    <line x1="0" y1="{height}" x2="55" y2="{height}"/><line x1="0" y1="{height}" x2="0" y2="{height - 55}"/>
-    <line x1="0" y1="{height}" x2="42" y2="{height - 42}"/><line x1="0" y1="{height}" x2="52" y2="{height - 18}"/><line x1="0" y1="{height}" x2="18" y2="{height - 52}"/>
+    <line x1="0" y1="{height}" x2="58" y2="{height}"/><line x1="0" y1="{height}" x2="0" y2="{height - 58}"/>
+    <line x1="0" y1="{height}" x2="44" y2="{height - 44}"/><line x1="0" y1="{height}" x2="54" y2="{height - 18}"/><line x1="0" y1="{height}" x2="18" y2="{height - 54}"/>
     <path d="M 14 {height} A 14 14 0 0 0 0 {height - 14}"/><path d="M 28 {height} A 28 28 0 0 0 0 {height - 28}"/><path d="M 42 {height} A 42 42 0 0 0 0 {height - 42}"/>
 
     <!-- أسفل يمين -->
-    <line x1="{width}" y1="{height}" x2="{width - 55}" y2="{height}"/><line x1="{width}" y1="{height}" x2="{width}" y2="{height - 55}"/>
-    <line x1="{width}" y1="{height}" x2="{width - 42}" y2="{height - 42}"/><line x1="{width}" y1="{height}" x2="{width - 52}" y2="{height - 18}"/><line x1="{width}" y1="{height}" x2="{width - 18}" y2="{height - 52}"/>
+    <line x1="{width}" y1="{height}" x2="{width - 58}" y2="{height}"/><line x1="{width}" y1="{height}" x2="{width}" y2="{height - 58}"/>
+    <line x1="{width}" y1="{height}" x2="{width - 44}" y2="{height - 44}"/><line x1="{width}" y1="{height}" x2="{width - 54}" y2="{height - 18}"/><line x1="{width}" y1="{height}" x2="{width - 18}" y2="{height - 54}"/>
     <path d="M {width - 14} {height} A 14 14 0 0 1 {width} {height - 14}"/><path d="M {width - 28} {height} A 28 28 0 0 1 {width} {height - 28}"/><path d="M {width - 42} {height} A 42 42 0 0 1 {width} {height - 42}"/>
   </g>
 """
 
 
-def random_sculls_and_spiders(seed_val, width, height, count=8):
+def random_skulls_and_spiders(seed_val, width, height, count=9):
     rng = random.Random(seed_val)
     icons = ["💀", "🕷️"]
     elements = []
     for _ in range(count):
-        x = rng.randint(58, width - 58)
-        y = rng.randint(54, height - 34)
+        x = rng.randint(60, width - 60)
+        y = rng.randint(56, height - 30)
         icon = rng.choice(icons)
         size = rng.choice([11, 13, 15])
-        opacity = rng.choice(["0.22", "0.28", "0.35"])
+        opacity = rng.choice(["0.20", "0.28", "0.35"])
         elements.append(
             f'<text x="{x}" y="{y}" font-size="{size}" opacity="{opacity}" text-anchor="middle">{icon}</text>'
         )
     return "\n  ".join(elements)
+
+
+def apply_dark_web_decorations(seed_val, width, height, grid_id, count=9):
+    # إطار داخلي + شبكة + شباك زوايا + عناكب وجماجم عشوائية موحدة لكل الكروت
+    return f"""
+  <rect x="8" y="8" width="{width - 16}" height="{height - 16}" rx="9" fill="url(#{grid_id})" stroke="#450a0a" stroke-width="1"/>
+  {spiderweb_corners(width, height)}
+  {random_skulls_and_spiders(seed_val, width, height, count=count)}
+"""
 
 
 def build_overview_svg(user_data, repos, total_commits):
@@ -138,8 +147,7 @@ def build_overview_svg(user_data, repos, total_commits):
         )
 
     polyline_pts = " ".join(points)
-    scatter_svg = random_sculls_and_spiders(101, 500, 305, count=9)
-    webs_svg = spiderweb_corners(500, 305)
+    decor_svg = apply_dark_web_decorations(101, 500, 305, "gridOver", count=9)
 
     return f"""<svg width="500" height="305" viewBox="0 0 500 305" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -148,15 +156,13 @@ def build_overview_svg(user_data, repos, total_commits):
       <stop offset="55%" stop-color="#140305"/>
       <stop offset="100%" stop-color="#260408"/>
     </linearGradient>
-    <pattern id="gridPat" width="20" height="20" patternUnits="userSpaceOnUse">
+    <pattern id="gridOver" width="20" height="20" patternUnits="userSpaceOnUse">
       <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#450a0a" stroke-width="0.6" opacity="0.4"/>
     </pattern>
   </defs>
 
   <rect width="500" height="305" rx="12" fill="url(#bgGrad)" stroke="#7f1d1d" stroke-width="2"/>
-  <rect x="8" y="8" width="484" height="289" rx="9" fill="url(#gridPat)" stroke="#450a0a" stroke-width="1"/>
-  {webs_svg}
-  {scatter_svg}
+  {decor_svg}
 
   <text x="24" y="34" fill="#ef4444" font-size="16" font-weight="bold" font-family="monospace">
     💀 {USERNAME} // SYSTEM TELEMETRY 🕷️
@@ -229,8 +235,7 @@ def build_languages_svg(repos):
         )
         y_cursor += 28
 
-    scatter_svg = random_sculls_and_spiders(202, 500, 265, count=8)
-    webs_svg = spiderweb_corners(500, 265)
+    decor_svg = apply_dark_web_decorations(202, 500, 265, "gridLang", count=8)
 
     return f"""<svg width="500" height="265" viewBox="0 0 500 265" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -239,11 +244,13 @@ def build_languages_svg(repos):
       <stop offset="60%" stop-color="#140305"/>
       <stop offset="100%" stop-color="#260408"/>
     </linearGradient>
+    <pattern id="gridLang" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#450a0a" stroke-width="0.6" opacity="0.4"/>
+    </pattern>
   </defs>
 
   <rect width="500" height="265" rx="12" fill="url(#bgLang)" stroke="#7f1d1d" stroke-width="2"/>
-  {webs_svg}
-  {scatter_svg}
+  {decor_svg}
 
   <text x="24" y="34" fill="#ef4444" font-size="16" font-weight="bold" font-family="monospace">
     🕷️ LANGUAGE DISTRIBUTION // DARK CORE 💀
@@ -261,7 +268,6 @@ def build_languages_svg(repos):
 
 
 def build_activity_card_svg(repos):
-    # كرت ثالث: نبض المشاريع والنجوم وأحدث التحديثات
     non_forks = [r for r in repos if not r.get("fork")]
     by_stars = sorted(non_forks, key=lambda r: r.get("stargazers_count", 0), reverse=True)[:3]
     by_recent = sorted(non_forks, key=lambda r: r.get("pushed_at", ""), reverse=True)[:2]
@@ -290,8 +296,7 @@ def build_activity_card_svg(repos):
         )
         y += 23
 
-    scatter_svg = random_sculls_and_spiders(303, 500, 215, count=7)
-    webs_svg = spiderweb_corners(500, 215)
+    decor_svg = apply_dark_web_decorations(303, 500, 215, "gridAct", count=7)
 
     return f"""<svg width="500" height="215" viewBox="0 0 500 215" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -300,11 +305,13 @@ def build_activity_card_svg(repos):
       <stop offset="65%" stop-color="#140305"/>
       <stop offset="100%" stop-color="#260408"/>
     </linearGradient>
+    <pattern id="gridAct" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#450a0a" stroke-width="0.6" opacity="0.4"/>
+    </pattern>
   </defs>
 
   <rect width="500" height="215" rx="12" fill="url(#bgAct)" stroke="#7f1d1d" stroke-width="2"/>
-  {webs_svg}
-  {scatter_svg}
+  {decor_svg}
 
   <text x="24" y="34" fill="#ef4444" font-size="15" font-weight="bold" font-family="monospace">
     💀 REPO RADAR &amp; RECENT ACTIVITY 🕷️
