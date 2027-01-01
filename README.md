@@ -39,10 +39,16 @@ I'm a student and beginner programmer building a **medium-scale AI model from sc
 
 ---
 
-## 💀 GitHub Stats 💀
+## 💀 GitHub Stats 🕷️
 
-![GitHub Stats](./assets/stats/overview.svg)
-![Top Languages](./assets/stats/languages.svg)
+<p align="center">
+  <img src="./assets/stats/overview.svg" width="48%" alt="GitHub Overview Stats"/>
+  <img src="./assets/stats/languages.svg" width="48%" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="./assets/stats/activity.svg" width="52%" alt="Repo Radar and Recent Activity"/>
+</p>
 ---
 
 ## 🔗 Connect With Me
