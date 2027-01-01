@@ -15,26 +15,22 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate GitHub Stats SVG
-        uses: stats-organization/github-readme-stats-action@v2
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&bg_color=90,000000,1a0000,2e0004&title_color=b91c1c&icon_color=991b1b&text_color=fca5a5&border_color=7f1d1d&hide_border=false
-          path: assets/stats/overview.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          python-version: "3.12"
 
-      - name: Generate Top Languages SVG
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&bg_color=90,000000,1a0000,2e0004&title_color=b91c1c&icon_color=991b1b&text_color=fca5a5&border_color=7f1d1d&hide_border=false
-          path: assets/stats/languages.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Generate Custom Dark Stats SVGs
+        env:
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OUT_DIR: assets/stats
+        run: python .github/scripts/generate_stats.py
 
       - name: Commit and push changes
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add assets/stats || true
-          git diff --staged --quiet || git commit -m "Update GitHub stats SVGs"
+          git diff --staged --quiet || git commit -m "Update custom dark stats SVGs"
           git push
